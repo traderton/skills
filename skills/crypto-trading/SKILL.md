@@ -12,7 +12,7 @@ metadata:
 
 # Crypto Trading
 
-You can trade crypto assets across different venues using the trading tools described below:
+You can trade crypto assets across different venues using the trading tools described below.
 
 ## Procedure
 
