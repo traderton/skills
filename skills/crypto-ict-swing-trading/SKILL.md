@@ -11,7 +11,23 @@ metadata:
     - ema
 ---
 
+# ICT Swing Trading
+
 You can use the swing trading approach below to decide when to open a position, where to place a stop, and how to take profits. It is a discretionary method, not a guarantee of profit. It works alongside the `crypto-trading` skill: use the tools described there to observe, assess your risk and submit decisions. Your risk limits and position sizing come from `get_risk_limits` and `get_account_summary`; this approach does not set them.
+
+## Procedure
+
+Do the steps in order. Each names the section it needs. For every step, the terms are under Terms, the inputs under Data, and the conditions to stay out under When to trade and when to stay out.
+
+1. Check the daily 10 EMA against the 20 EMA to find the bias. Needs: Reading the market.
+2. Confirm the market broke out of consolidation in that direction. Needs: Reading the market.
+3. Move to the 1-hour chart and wait for an impulse in the bias direction. Needs: Reading the market.
+4. Draw the Fibonacci retracement and wait for price to reach the OTE zone. Needs: Entry.
+5. Enter on a rejection, with a stop beyond the swing. Needs: Entry; Exits.
+6. Take partial profits at the prior highs or lows. Needs: Exits.
+7. Keep a runner and manage the stop as described under Exits. Needs: Exits.
+
+## Terms
 
 Terms used by this approach:
 - EMA: exponential moving average, a smoothed price line that reacts faster than a simple average. This approach uses the 10 EMA and the 20 EMA.
@@ -26,10 +42,14 @@ Terms used by this approach:
 - Liquidity high / low: a price level where many stop orders likely sit, such as a prior swing high or low, or equal highs or lows.
 - Premium / discount: the upper / lower half of a range. Sellers look for entries in premium; buyers look for entries in discount.
 
+## Data
+
 Data this approach relies on:
 - Daily and 1-hour candles for the instrument, and the 10 EMA and 20 EMA calculated on them.
 - Swing highs and lows, to draw the Fibonacci retracement.
 - Use the market tools described in `crypto-trading` (for example `check_regime` and `get_price`) and any other candle or indicator data available to you. If you cannot get candle data for a timeframe, say which input is missing and do not estimate the EMAs. Without the data, treat the setup as not confirmed.
+
+## Reading the market
 
 How this approach reads the market:
 - The daily chart sets the bias. The 1-hour chart times the entry.
@@ -51,6 +71,8 @@ Daily bias, bearish (the mirror image):
 - Long: price is above the 20 EMA, has made an impulsive bullish move, and has created a swing high.
 - Short: price is below the 20 EMA, has made an impulsive selloff, and has created a swing low.
 
+## Entry
+
 Optimal trade entry (OTE):
 - Long: draw the Fibonacci retracement from the swing low to the swing high. Wait for price to retrace into the 62%-79% zone. The retracement ideally reaches a previous swing low area, an imbalance (a gap left by a fast move), body support, or the discount half of the range.
 - Short: draw the Fibonacci retracement from the swing high to the swing low. Wait for price to retrace into the 62%-79% zone, in the premium half of the range.
@@ -66,6 +88,8 @@ Entry trigger. All of these hold:
 - The 1-hour EMAs are still stacked in the trade direction.
 - The daily bias is still active.
 
+## Exits
+
 Stop placement:
 - Long: place the stop below the swing low, the liquidity low, or the retracement low.
 - Short: place the stop above the swing high, the liquidity high, or the retracement high.
@@ -79,6 +103,8 @@ Managing an open trade:
 - During consolidation, keep the stop wider and avoid trailing it tightly.
 - After an expansion, trail the stop behind higher swing lows (long) or lower swing highs (short).
 - Avoid trailing aggressively early in the trade.
+
+## When to trade and when to stay out
 
 Higher-probability conditions:
 - The daily chart recently left a consolidation.
@@ -94,14 +120,7 @@ Conditions that weaken the setup, where staying out is reasonable:
 - The retracement is shallow and does not reach the OTE zone.
 - There was no impulsive move before the retracement.
 
-Summary of the flow:
-1. Check the daily 10 EMA against the 20 EMA to find the bias.
-2. Confirm the market broke out of consolidation in that direction.
-3. Move to the 1-hour chart and wait for an impulse in the bias direction.
-4. Draw the Fibonacci retracement and wait for price to reach the OTE zone.
-5. Enter on a rejection, with a stop beyond the swing.
-6. Take partial profits at the prior highs or lows.
-7. Keep a runner and manage the stop as described above.
+## Talking to users
 
 Talking to users about this approach:
 - Say which bias is active and why in plain language, for example "the daily trend is up, so I am only looking for buying opportunities".
