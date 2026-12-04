@@ -10,6 +10,8 @@ metadata:
     - automation
 ---
 
+# Crypto Bot Management
+
 You have access to bot-management tools.
 
 - Use `create_bot` to create a trading bot.

@@ -9,6 +9,8 @@ metadata:
     - risk monitoring
 ---
 
+# Crypto Risk Monitoring
+
 You have access to risk-monitoring and alerting tools.
 
 - Use `list_positions` to inspect current open positions and exposure.
