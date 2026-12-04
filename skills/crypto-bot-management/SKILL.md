@@ -2,6 +2,7 @@
 name: crypto-bot-management
 description: "Create, start, stop, and monitor crypto trading bots on the Traderton platform. Use when an agent wants to run, inspect, or reconfigure automated trading bots."
 metadata:
+  requires: trading, messaging
   tags:
     - crypto
     - trading

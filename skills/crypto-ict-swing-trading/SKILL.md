@@ -2,6 +2,7 @@
 name: crypto-ict-swing-trading
 description: "An ICT-style swing trading approach for crypto: a daily EMA bias with hourly optimal trade entries (OTE), stop placement, scaling out and trade management. Use when an agent is asked to swing trade with this method, in rising or falling markets."
 metadata:
+  requires: trading
   tags:
     - crypto
     - trading

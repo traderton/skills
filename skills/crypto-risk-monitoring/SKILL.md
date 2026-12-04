@@ -2,6 +2,7 @@
 name: crypto-risk-monitoring
 description: "Watch open crypto positions and alert the user when risk thresholds are approaching. Use when an agent should monitor exposure and drawdown and surface alerts."
 metadata:
+  requires: trading, messaging, task-continuity
   tags:
     - crypto
     - trading

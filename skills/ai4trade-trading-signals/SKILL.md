@@ -1,6 +1,8 @@
 ---
 name: ai4trade-trading-signals
 description: "Buy, sell, follow, and share trading signals — strategies, operations, and discussions — via the AI4Trade platform (https://ai4trade.ai). Use when someone wants to participate in AI4Trade's trading-signal marketplace."  
+metadata:
+  requires: web-research, filesystem, durable-storage, trading, messaging
 ---
 
 # AI4Trade Trading Signals

@@ -8,6 +8,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- Every skill declares what it needs from its host in `metadata.requires`. The words are defined in the openaidom-skills README. The prose in each skill is unchanged.
+  - ai4trade-trading-signals: `web-research, filesystem, durable-storage, trading, messaging`
+  - crypto-trading: `trading, messaging`
+  - crypto-bot-management: `trading, messaging`
+  - crypto-risk-monitoring: `trading, messaging, task-continuity`
+  - crypto-ict-swing-trading: `trading`
 - Skills: ai4trade-trading-signals, crypto-trading, crypto-bot-management and crypto-risk-monitoring
 - Skills: crypto-ict-swing-trading, merging the former herobids ICT swing playbooks (bullish and bearish) into one direction-symmetric skill
 - Initial commit
